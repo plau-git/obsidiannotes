@@ -1,5 +1,5 @@
 %% Begin Waypoint %%
-- [[A Test file]]
+- [[A New test file]]
 - [[D Absolutely convergent series]]
 - [[D Alternating series]]
 - [[D Conditionally convergent series]]
