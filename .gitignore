@@ -1,0 +1,27 @@
+# 1. Ignore EVERYTHING in the vault by default
+*
+
+# 2. Allow Quartz v5 engine files
+!.gitignore
+!package.json
+!package-lock.json
+!tsconfig.json
+!quartz.config.yaml
+!quartz.lock.json
+!quartz.ts
+!globals.d.ts
+!index.d.ts
+!.github/
+!.github/**
+!quartz/
+!quartz/**
+
+# 3. Allow your Homepage
+!index.md
+
+# 4. Allow BSc - Year 1 path & specific math subjects (including all nested subfolders)
+!BSc - Year 1/
+!BSc - Year 1/Sem 2/
+!BSc - Year 1/Sem 2/MAST10009 - Accelerated Mathematics 2/
+!BSc - Year 1/Sem 2/MAST10009 - Accelerated Mathematics 2/**/
+!BSc - Year 1/Sem 2/MAST10009 - Accelerated Mathematics 2/**

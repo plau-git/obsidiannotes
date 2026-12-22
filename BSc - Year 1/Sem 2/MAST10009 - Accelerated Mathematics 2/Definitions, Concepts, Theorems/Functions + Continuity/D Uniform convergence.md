@@ -1,0 +1,2 @@
+>[!theorem] Uniform convergence of a sequence of functions
+>A sequence of functions ${}\{f_{n}(x)\}{}$ is said to **converge uniformly** on an interval ${}I{}$ to a function ${}f(x){}$ if, given any ${}\epsilon{}$, there exists ${}N{}$ independent of ${}x{}$ such that when ${}n>N{}$ we have ${}|f_{n}(x)-f(x)|<\epsilon{}$ for all ${}x \in I{}$.
